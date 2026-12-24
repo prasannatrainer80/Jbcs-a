@@ -1,0 +1,38 @@
+<html>
+    <head>
+        <script>
+            function show() {
+                var result = "";
+                if (frmData.chkShiva.checked==true) {
+                    result+="Shiva is Present...<br/>".fontcolor("green");
+                } else {
+                    result+="Shiva is Absent...<br/>".fontcolor("red");
+                }
+                if (frmData.chkNikhil.checked==true) {
+                    result+="Nikhil is Present...<br/>".fontcolor("green");
+                } else {
+                    result+="Nikhil is Absent...<br/>".fontcolor("red");
+                }
+                if (frmData.chkMallikharjun.checked==true) {
+                    result+="Mallikharjun is Present...<br/>".fontcolor("green");
+                } else {
+                    result+="Mallikharjun is Absent...<br/>".fontcolor("red");
+                }
+                document.getElementById("result").innerHTML = result;
+            }
+        </script>
+    </head>
+<body>
+    <form name="frmData">
+        <center>
+            <input type="checkbox" name="chkShiva" onchange="show()" /> Shiva 
+            <br/>
+            <input type="checkbox" name="chkMallikharjun" onchange="show()" /> Mallikharjun
+            <br/>
+            <input type="checkbox" name="chkNikhil" onchange="show()" /> Nikhil 
+            <br/><hr/>
+            <span id="result"></span>
+        </center>
+    </form>
+</body>    
+</html>
